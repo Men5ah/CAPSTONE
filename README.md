@@ -1,6 +1,7 @@
 # An Investigation on the Feasibility of Machine Learning Models in Predicting and Preventing Credential Stuffing Attacks
 
-Author: John Adenu-Mensah
+NB: See [demo](Men5ah/CAPSTONE/demo) for a demonstration of the system
+For my full presentation, use this link: [Presentation](https://youtu.be/Q0IXb5xIzzY)
 
 Account Takeover Attacks (ATOs), fueled in large part by credential stuffing, are increasing at an alarming pace, presenting dire risks to individuals and organizations. Legacy
 security solutions are hard-pressed to match the escalating automation and innovation of credential stuffing attacks, especially with high-risk, low-tech users remaining exposed through
